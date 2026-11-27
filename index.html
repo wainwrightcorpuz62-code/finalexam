@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pamana Crafts | Souvenir & Local Products Catalog</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- External Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Consistent Responsive Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+            <a class="navbar-brand fw-bold" href="#home">Pamana Local Catalog</a>
+            <input type="checkbox" id="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle Menu">&#9776; Menu</label>
+
+            <ul class="navbar-nav ms-auto nav-menu-list">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#catalog">All Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="#handicrafts">Handicrafts</a></li>
+                <li class="nav-item"><a class="nav-link" href="#delicacies">Delicacies</a></li>
+                <li class="nav-item"><a class="nav-link" href="#textiles">Woven Textiles</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gallery">Artisan Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- 1. HOME SECTION + INTERACTIVE SLIDER -->
+        <section id="home" class="css-slider" aria-label="Featured Souvenirs Slider">
+            <input type="radio" name="slider" id="slide1" checked>
+            <input type="radio" name="slider" id="slide2">
+            <input type="radio" name="slider" id="slide3">
+
+            <div class="slides">
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1200&q=80" alt="Handwoven bamboo baskets displayed at a local market">
+                    <div class="slide-caption">
+                        <h1 class="display-5 fw-bold">Authentic Local Souvenirs</h1>
+                        <p class="lead">Handcrafted heritage pieces and regional delicacies made by local artisans.</p>
+                        <a href="#catalog" class="btn btn-warning fw-semibold">Explore Full Catalog</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1200&q=80" alt="Traditional handloom woven fabrics in vibrant colors">
+                    <div class="slide-caption">
+                        <h2 class="display-5 fw-bold">Traditional Woven Textiles</h2>
+                        <p class="lead">Intricate patterns passed down through generations of master weavers.</p>
+                        <a href="#textiles" class="btn btn-warning fw-semibold">View Woven Textiles</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?auto=format&fit=crop&w=1200&q=80" alt="Artisanal cacao tablets and native delicacies">
+                    <div class="slide-caption">
+                        <h2 class="display-5 fw-bold">Regional Pasalubong & Treats</h2>
+                        <p class="lead">Small-batch roasted cacao, mountain honey, and native sweets.</p>
+                        <a href="#delicacies" class="btn btn-warning fw-semibold">Browse Delicacies</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-dots">
+                <label for="slide1" aria-label="Slide 1"></label>
+                <label for="slide2" aria-label="Slide 2"></label>
+                <label for="slide3" aria-label="Slide 3"></label>
+            </div>
+        </section>
+
+        <!-- Price & Bulk Bundle Reference Table -->
+        <section class="container my-5">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-7">
+                    <h2 class="fw-bold mb-3">Support Local Craftsmanship</h2>
+                    <p>Our catalog showcases authentic souvenirs, sustainable woodcrafts, handwoven fabrics, and homemade delicacies. Every item includes artisan origin details to help travelers and gift-givers find meaningful keepsakes.</p>
+                    <div class="row g-3 mt-2">
+                        <div class="col-md-4">
+                            <div class="p-3 border rounded bg-white text-center h-100">
+                                <h3 class="h5 fw-bold">Handicrafts</h3>
+                                <p class="small text-muted">Wood, bamboo & clay decor</p>
+                                <a href="#handicrafts" class="btn btn-sm btn-heritage">Jump to Section</a>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 border rounded bg-white text-center h-100">
+                                <h3 class="h5 fw-bold">Delicacies</h3>
+                                <p class="small text-muted">Native sweets, cacao & honey</p>
+                                <a href="#delicacies" class="btn btn-sm btn-heritage">Jump to Section</a>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="p-3 border rounded bg-white text-center h-100">
+                                <h3 class="h5 fw-bold">Textiles</h3>
+                                <p class="small text-muted">Handloom scarves & bags</p>
+                                <a href="#textiles" class="btn btn-sm btn-heritage">Jump to Section</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="card shadow-sm p-4">
+                        <h3 class="h5 fw-bold mb-3">Souvenir Price & Bundle Guide</h3>
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-sm mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Souvenir Category</th>
+                                        <th>Price Range</th>
+                                        <th>Bulk (5+)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Wood & Bamboo Crafts</td>
+                                        <td>₱420 – ₱780</td>
+                                        <td>10% Off</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Regional Delicacies</td>
+                                        <td>₱220 – ₱350</td>
+                                        <td>10% Off</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Handwoven Textiles</td>
+                                        <td>₱480 – ₱850</td>
+                                        <td>10% Off</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Abaca Gift Wrapping</td>
+                                        <td>₱50 / item</td>
+                                        <td>Free</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="container">
+
+        <!-- 2. INTERACTIVE FILTERABLE CATALOG -->
+        <section id="catalog" class="container my-5">
+            <h2 class="fw-bold mb-2">Interactive Souvenir Catalog</h2>
+            <p class="text-muted mb-4">Click a category pill below to filter items across all local product collections.</p>
+
+            <input type="radio" name="main-filter" id="filter-all" class="filter-radio" checked>
+            <input type="radio" name="main-filter" id="filter-craft" class="filter-radio">
+            <input type="radio" name="main-filter" id="filter-food" class="filter-radio">
+            <input type="radio" name="main-filter" id="filter-textile" class="filter-radio">
+
+            <div class="filter-controls mb-4">
+                <label for="filter-all" class="filter-label">All Products (9)</label>
+                <label for="filter-craft" class="filter-label">Handicrafts (3)</label>
+                <label for="filter-food" class="filter-label">Delicacies (3)</label>
+                <label for="filter-textile" class="filter-label">Woven Textiles (3)</label>
+            </div>
+
+            <div class="row g-4 filter-grid">
+                <!-- Content Group 1: Handicrafts -->
+                <div id="handicrafts" class="col-md-4 filter-item craft">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Hand-carved acacia wood salad bowl">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Handicrafts • Wood</span>
+                            <h3 class="h5 card-title">Acacia Salad Bowl Set</h3>
+                            <p class="card-text small">Sustainably sourced acacia wood polished with natural beeswax.</p>
+                            <p class="fw-bold mb-0">₱550.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 filter-item craft">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Handwoven bamboo pendant lampshade">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Handicrafts • Bamboo</span>
+                            <h3 class="h5 card-title">Woven Bamboo Lamp</h3>
+                            <p class="card-text small">Intricately braided bamboo strips crafted by village basket weavers.</p>
+                            <p class="fw-bold mb-0">₱780.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 filter-item craft">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Traditional handmade clay pottery jar">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Handicrafts • Pottery</span>
+                            <h3 class="h5 card-title">Terracotta Burnay Jar</h3>
+                            <p class="card-text small">Kiln-fired red clay miniature jar ideal for home decor or storage.</p>
+                            <p class="fw-bold mb-0">₱420.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Group 2: Local Delicacies -->
+                <div id="delicacies" class="col-md-4 filter-item food">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1548907040-4baa42d10919?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Artisanal dark cacao chocolate tablets">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Delicacies • Cacao</span>
+                            <h3 class="h5 card-title">Tablea Pure Cacao Rounds</h3>
+                            <p class="card-text small">100% roasted heirloom cacao beans ground into rich hot chocolate tablets.</p>
+                            <p class="fw-bold mb-0">₱220.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 filter-item food">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Glass jar of golden wildflower honey">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Delicacies • Honey</span>
+                            <h3 class="h5 card-title">Wildflower Mountain Honey</h3>
+                            <p class="card-text small">Raw, unfiltered honey harvested sustainably by highland beekeepers.</p>
+                            <p class="fw-bold mb-0">₱350.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 filter-item food">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Glazed roasted nuts in a bowl">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Delicacies • Sweets</span>
+                            <h3 class="h5 card-title">Caramelized Pili Nuts</h3>
+                            <p class="card-text small">Crunchy roasted pili nuts glazed in organic muscovado sugar.</p>
+                            <p class="fw-bold mb-0">₱290.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Group 3: Woven Textiles -->
+                <div id="textiles" class="col-md-4 filter-item textile">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Handwoven geometric pattern table runner">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Textiles • Linens</span>
+                            <h3 class="h5 card-title">Inabel Geometric Runner</h3>
+                            <p class="card-text small">Handwoven cotton table runner featuring traditional diamond motifs.</p>
+                            <p class="fw-bold mb-0">₱480.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 filter-item textile">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Soft handloom cotton shawl">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Textiles • Wearables</span>
+                            <h3 class="h5 card-title">Natural Dyed Cotton Shawl</h3>
+                            <p class="card-text small">Breathable hand-spun wrap dyed using mahogany bark and indigo leaves.</p>
+                            <p class="fw-bold mb-0">₱620.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 filter-item textile">
+                    <div class="card product-card h-100">
+                        <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Braided abaca fiber shoulder tote bag">
+                        <div class="card-body">
+                            <span class="badge badge-category mb-2">Textiles • Bags</span>
+                            <h3 class="h5 card-title">Abaca & Loom Tote Bag</h3>
+                            <p class="card-text small">Durable braided abaca fiber tote lined with handwoven striped fabric.</p>
+                            <p class="fw-bold mb-0">₱850.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="container">
+
+        <!-- 3. ARTISAN GALLERY (PURE CSS LIGHTBOX) -->
+        <section id="gallery" class="container my-5">
+            <h2 class="fw-bold mb-2">Artisan Workshops & Process Gallery</h2>
+            <p class="text-muted mb-4">Click any image below to open a larger preview of our local craftspeople at work.</p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <a href="#img1" class="text-decoration-none text-dark">
+                        <div class="gallery-thumb shadow-sm bg-white p-2 border">
+                            <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=800&q=80" alt="Potter shaping clay on a traditional wheel">
+                            <p class="fw-semibold mt-2 mb-0 px-1">Clay Pottery Shaping</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="#img2" class="text-decoration-none text-dark">
+                        <div class="gallery-thumb shadow-sm bg-white p-2 border">
+                            <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" alt="Close up of colorful threads on a wooden loom">
+                            <p class="fw-semibold mt-2 mb-0 px-1">Traditional Handloom Weaving</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="#img3" class="text-decoration-none text-dark">
+                        <div class="gallery-thumb shadow-sm bg-white p-2 border">
+                            <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=800&q=80" alt="Hand-braided rattan and bamboo baskets">
+                            <p class="fw-semibold mt-2 mb-0 px-1">Bamboo Basketry</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Lightbox Modals -->
+            <div id="img1" class="css-lightbox">
+                <div class="css-lightbox-content">
+                    <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&w=800&q=80" alt="Potter shaping clay on a traditional wheel">
+                    <p class="mt-2 mb-3 fw-bold">Clay Pottery Shaping — Local Ceramic Guild</p>
+                    <a href="#gallery" class="btn btn-heritage btn-sm">Close Preview</a>
+                </div>
+            </div>
+
+            <div id="img2" class="css-lightbox">
+                <div class="css-lightbox-content">
+                    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80" alt="Close up of colorful threads on a wooden loom">
+                    <p class="mt-2 mb-3 fw-bold">Traditional Handloom Weaving — Heritage Weavers Cooperative</p>
+                    <a href="#gallery" class="btn btn-heritage btn-sm">Close Preview</a>
+                </div>
+            </div>
+
+            <div id="img3" class="css-lightbox">
+                <div class="css-lightbox-content">
+                    <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=800&q=80" alt="Hand-braided rattan and bamboo baskets">
+                    <p class="mt-2 mb-3 fw-bold">Bamboo Basketry — Highland Craft Collective</p>
+                    <a href="#gallery" class="btn btn-heritage btn-sm">Close Preview</a>
+                </div>
+            </div>
+        </section>
+
+        <hr class="container">
+
+        <!-- 4. ABOUT SECTION -->
+        <section id="about" class="container my-5">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">About Pamana Local Catalog</h2>
+                    <p>Pamana Local Catalog was created to connect visitors, students, and souvenir shoppers directly with regional artisans, weavers, and small-batch food producers.</p>
+                    <p>By documenting traditional craft methods and fair retail prices in one accessible directory, we help preserve cultural heritage while supporting sustainable livelihoods in local communities.</p>
+                    <ul class="list-group list-group-flush mt-3">
+                        <li class="list-group-item bg-transparent"><strong>100% Locally Sourced:</strong> Every item is made by regional partner cooperatives.</li>
+                        <li class="list-group-item bg-transparent"><strong>Eco-Friendly Materials:</strong> Sustainably harvested bamboo, acacia, and natural dyes.</li>
+                        <li class="list-group-item bg-transparent"><strong>Transparent Pricing:</strong> Direct-from-artisan suggested retail rates.</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1590845947698-8924d7409b56?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded shadow-sm" alt="Display of handcrafted local souvenirs on wooden shelves">
+                </div>
+            </div>
+        </section>
+
+        <hr class="container">
+
+        <!-- 5. CONTACT SECTION -->
+        <section id="contact" class="container my-5">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">Contact & Wholesale Inquiries</h2>
+                    <p class="text-muted">Interested in bulk souvenir orders or featuring your local products in our catalog? Send us a message below.</p>
+
+                    <div id="submitted" class="alert alert-success submit-notice" role="alert">
+                        Thank you! Your inquiry has been received by our local artisans cooperative.
+                    </div>
+
+                    <form action="#submitted" class="bg-white p-4 rounded border shadow-sm">
+                        <div class="mb-3">
+                            <label for="visitorName" class="form-label">Full Name</label>
+                            <input type="text" id="visitorName" class="form-control" placeholder="Juan Dela Cruz" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="visitorEmail" class="form-label">Email Address</label>
+                            <input type="email" id="visitorEmail" class="form-control" placeholder="juan@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="inquiryTopic" class="form-label">Inquiry Type</label>
+                            <select id="inquiryTopic" class="form-select">
+                                <option>Bulk Souvenir / Pasalubong Order</option>
+                                <option>Artisan Product Submission</option>
+                                <option>General Catalog Question</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="visitorMsg" class="form-label">Message</label>
+                            <textarea id="visitorMsg" rows="4" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-heritage w-100">Send Inquiry</button>
+                    </form>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded border shadow-sm h-100">
+                        <h3 class="h5 fw-bold mb-3">Showroom & Cooperative Hub</h3>
+                        <p><strong>Address:</strong> Heritage Trade Center, MacArthur Highway, Urdaneta City, Pangasinan</p>
+                        <p><strong>Hours:</strong> Monday – Saturday, 8:00 AM – 6:00 PM</p>
+                        <p><strong>Email:</strong> info@pamanacatalog.ph</p>
+                        <p><strong>Phone:</strong> (075) 555-0194</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Pamana Local Products & Souvenir Catalog. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
